@@ -27,7 +27,7 @@
     </defs>
     <rect class="progress-bg" x="0" y="0" width="300" height="8" fill="#21262d" rx="4"/>
     <g clip-path="url(#progress-clip)">
-      <rect x="0" y="0" width="167.3853297116213" height="8" fill="#3178c6"/><rect x="167.3853297116213" y="0" width="71.55488783964178" height="8" fill="#f1e05a"/><rect x="238.94021755126306" y="0" width="20.39067267436575" height="8" fill="#b07219"/><rect x="259.3308902256288" y="0" width="14.76643423786747" height="8" fill="#663399"/><rect x="274.0973244634963" y="0" width="12.314911045458679" height="8" fill="#3572A5"/><rect x="286.412235508955" y="0" width="9.071165595218085" height="8" fill="#e34c26"/><rect x="295.4834011041731" y="0" width="2.9558965208934107" height="8" fill="#178600"/><rect x="298.4392976250665" y="0" width="1.5607023749335318" height="8" fill="#41b883"/>
+      <rect x="0" y="0" width="164.6379258509057" height="8" fill="#3178c6"/><rect x="164.6379258509057" y="0" width="69.59089778079708" height="8" fill="#f1e05a"/><rect x="234.22882363170277" y="0" width="19.466127520107946" height="8" fill="#b07219"/><rect x="253.6949511518107" y="0" width="14.096900895916969" height="8" fill="#663399"/><rect x="267.7918520477277" y="0" width="12.74052187780101" height="8" fill="#e34c26"/><rect x="280.5323739255287" y="0" width="11.756533618974446" height="8" fill="#3572A5"/><rect x="292.28890754450316" y="0" width="3.3992832539359683" height="8" fill="#f34b7d"/><rect x="295.6881907984391" y="0" width="2.821871525812443" height="8" fill="#178600"/>
     </g>
   </g>
   
@@ -35,41 +35,41 @@
   <g transform="translate(20, 70)">
     <circle cx="5" cy="5" r="5" fill="#3178c6"/>
     <text class="lang-name" x="14" y="8">TypeScript</text>
-    <text class="lang-percent" x="90" y="8">55.8%</text>
+    <text class="lang-percent" x="90" y="8">54.9%</text>
   </g>
   <g transform="translate(175, 70)">
     <circle cx="5" cy="5" r="5" fill="#f1e05a"/>
     <text class="lang-name" x="14" y="8">JavaScript</text>
-    <text class="lang-percent" x="90" y="8">23.9%</text>
+    <text class="lang-percent" x="90" y="8">23.2%</text>
   </g>
   <g transform="translate(20, 88)">
     <circle cx="5" cy="5" r="5" fill="#b07219"/>
     <text class="lang-name" x="14" y="8">Java</text>
-    <text class="lang-percent" x="90" y="8">6.8%</text>
+    <text class="lang-percent" x="90" y="8">6.5%</text>
   </g>
   <g transform="translate(175, 88)">
     <circle cx="5" cy="5" r="5" fill="#663399"/>
     <text class="lang-name" x="14" y="8">CSS</text>
-    <text class="lang-percent" x="90" y="8">4.9%</text>
+    <text class="lang-percent" x="90" y="8">4.7%</text>
   </g>
   <g transform="translate(20, 106)">
-    <circle cx="5" cy="5" r="5" fill="#3572A5"/>
-    <text class="lang-name" x="14" y="8">Python</text>
-    <text class="lang-percent" x="90" y="8">4.1%</text>
-  </g>
-  <g transform="translate(175, 106)">
     <circle cx="5" cy="5" r="5" fill="#e34c26"/>
     <text class="lang-name" x="14" y="8">HTML</text>
-    <text class="lang-percent" x="90" y="8">3.0%</text>
+    <text class="lang-percent" x="90" y="8">4.2%</text>
+  </g>
+  <g transform="translate(175, 106)">
+    <circle cx="5" cy="5" r="5" fill="#3572A5"/>
+    <text class="lang-name" x="14" y="8">Python</text>
+    <text class="lang-percent" x="90" y="8">3.9%</text>
   </g>
   <g transform="translate(20, 124)">
-    <circle cx="5" cy="5" r="5" fill="#178600"/>
-    <text class="lang-name" x="14" y="8">C#</text>
-    <text class="lang-percent" x="90" y="8">1.0%</text>
+    <circle cx="5" cy="5" r="5" fill="#f34b7d"/>
+    <text class="lang-name" x="14" y="8">C++</text>
+    <text class="lang-percent" x="90" y="8">1.1%</text>
   </g>
   <g transform="translate(175, 124)">
-    <circle cx="5" cy="5" r="5" fill="#41b883"/>
-    <text class="lang-name" x="14" y="8">Vue</text>
-    <text class="lang-percent" x="90" y="8">0.5%</text>
+    <circle cx="5" cy="5" r="5" fill="#178600"/>
+    <text class="lang-name" x="14" y="8">C#</text>
+    <text class="lang-percent" x="90" y="8">0.9%</text>
   </g>
 </svg>
